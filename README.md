@@ -8,7 +8,8 @@ The resources in this repository accompany Veracode training and provide practic
 
 Each folder contains the files, code, and instructions required for a training exercise.
 
-- [AI for developers]()
+### AI for developers
+- Use AI to update documentation  
 
 ## Learn more
 
