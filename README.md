@@ -12,6 +12,8 @@ Each folder contains the files, code, and instructions required for a training e
 
 ## Learn more
 
+Continue learning with the following Veracode resources.
+
 - [Veracode Docs](https://docs.veracode.com/)
 - [Veracode learning paths](https://docs.veracode.com/r/Learning_paths)
 - [Veracode Security Labs](https://docs.veracode.com/r/Security_Labs_course_catalog)
