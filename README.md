@@ -9,7 +9,7 @@ The resources in this repository accompany Veracode training and provide practic
 Each folder contains the files, code, and instructions required for a training exercise.
 
 ### AI for developers
-- [Use AI to update documentation](update-docs-api)
+- [Use AI to update documentation](https://github.com/mhowes-veracode/VeracodeLearning/tree/main/update-docs-ai)
 
 ## Learn more
 
