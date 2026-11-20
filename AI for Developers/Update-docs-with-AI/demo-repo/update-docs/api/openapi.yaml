@@ -1,0 +1,76 @@
+openapi: 3.0.0
+
+info:
+  title: User API
+  version: 1.0.0
+
+paths:
+  /users:
+    post:
+      summary: Create a user
+      operationId: createUser
+
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/CreateUserRequest"
+
+      responses:
+        "201":
+          description: User created
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/CreateUserResponse"
+
+        "409":
+          description: User already exists
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+
+components:
+  schemas:
+    CreateUserRequest:
+      type: object
+      required:
+        - username
+        - email
+        - organizationId
+      properties:
+        username:
+          type: string
+          maxLength: 100
+          example: alice
+        email:
+          type: string
+          format: email
+          example: alice@example.com
+        organizationId:
+          type: string
+          example: org-123
+
+    CreateUserResponse:
+      type: object
+      required:
+        - userId
+        - status
+      properties:
+        userId:
+          type: string
+          example: "12345"
+        status:
+          type: string
+          example: created
+
+    ErrorResponse:
+      type: object
+      required:
+        - error
+      properties:
+        error:
+          type: string
+          example: User already exists
