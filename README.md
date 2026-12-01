@@ -29,3 +29,6 @@ See the [LICENSE](https://github.com/veracode/.github/blob/main/LICENSE) for det
 
 ## Security
 [Our Commitment to Security](SECURITY.md)
+
+## Contributing
+Contributions are welcome! See [contributing guidelines](CONTRIBUTING.md) before submitting a pull request or opening an issue.
